@@ -42,4 +42,4 @@ jobs:
           file: ./Dockerfile
           platforms: linux/amd64
           push: true
-          tags: roomipkk/python-helloworld:latest
+          tags: roomipkk/roomipkk/go-helloworld:latest
