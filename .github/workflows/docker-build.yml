@@ -32,7 +32,7 @@ jobs:
         name: Login to DockerHub
         uses: docker/login-action@v1 
         with:
-          username: iftikharjaved
+          username: iftikharjaveid
           password: ${{ secrets.DOCKERHUB_TOKEN }}
       -
         name: Build and push
@@ -42,4 +42,4 @@ jobs:
           file: ./Dockerfile
           platforms: linux/amd64
           push: true
-          tags: roomipkk/roomipkk/go-helloworld:latest
+          tags: roomipkk/go-helloworld:latest
